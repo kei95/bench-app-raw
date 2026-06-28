@@ -2,7 +2,7 @@ import react from "@vitejs/plugin-react";
 import path from "path";
 import { defineConfig } from "vite";
 
-const sdsRoot = path.resolve(__dirname, "../sds/src");
+const sdsRoot = path.resolve(__dirname, "../sds-raw/src");
 
 export default defineConfig({
   base: "./",

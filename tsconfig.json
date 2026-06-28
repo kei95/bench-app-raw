@@ -14,23 +14,23 @@
     "strict": true,
     "baseUrl": ".",
     "paths": {
-      "compositions": ["../sds/src/ui/compositions"],
-      "compositions/*": ["../sds/src/ui/compositions/*"],
-      "data": ["../sds/src/data"],
-      "data/*": ["../sds/src/data/*"],
-      "hooks": ["../sds/src/ui/hooks"],
-      "hooks/*": ["../sds/src/ui/hooks/*"],
-      "icons": ["../sds/src/ui/icons"],
-      "icons/*": ["../sds/src/ui/icons/*"],
-      "images": ["../sds/src/ui/images"],
-      "images/*": ["../sds/src/ui/images/*"],
-      "layout": ["../sds/src/ui/layout"],
-      "layout/*": ["../sds/src/ui/layout/*"],
-      "primitives": ["../sds/src/ui/primitives"],
-      "primitives/*": ["../sds/src/ui/primitives/*"],
-      "utils": ["../sds/src/ui/utils"],
-      "utils/*": ["../sds/src/ui/utils/*"]
+      "compositions": ["../sds-raw/src/ui/compositions"],
+      "compositions/*": ["../sds-raw/src/ui/compositions/*"],
+      "data": ["../sds-raw/src/data"],
+      "data/*": ["../sds-raw/src/data/*"],
+      "hooks": ["../sds-raw/src/ui/hooks"],
+      "hooks/*": ["../sds-raw/src/ui/hooks/*"],
+      "icons": ["../sds-raw/src/ui/icons"],
+      "icons/*": ["../sds-raw/src/ui/icons/*"],
+      "images": ["../sds-raw/src/ui/images"],
+      "images/*": ["../sds-raw/src/ui/images/*"],
+      "layout": ["../sds-raw/src/ui/layout"],
+      "layout/*": ["../sds-raw/src/ui/layout/*"],
+      "primitives": ["../sds-raw/src/ui/primitives"],
+      "primitives/*": ["../sds-raw/src/ui/primitives/*"],
+      "utils": ["../sds-raw/src/ui/utils"],
+      "utils/*": ["../sds-raw/src/ui/utils/*"]
     }
   },
-  "include": ["src", "../sds/src/index.d.ts"]
+  "include": ["src", "../sds-raw/src/index.d.ts"]
 }
